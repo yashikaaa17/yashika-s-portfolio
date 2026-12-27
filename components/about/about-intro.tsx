@@ -7,7 +7,6 @@ const ACADEMICS = [
   { key: 'currently', value: 'B.Tech CSE' },
   { key: 'university', value: 'BML Munjal University' },
   { key: 'year', value: 'Second Year' },
-  { key: 'before_this', value: 'Completed school education' },
 ]
 
 export function AboutIntro() {
@@ -30,10 +29,8 @@ export function AboutIntro() {
           </p>
         </div>
         <p className="max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-          {"I'm "}
-          <strong className="font-semibold text-foreground">Yashika Choudhary</strong>
           {
-            ", a second-year B.Tech Computer Science and Engineering student at BML Munjal University. I enjoy exploring technology, understanding how things work and turning ideas into projects. I'm still discovering my strengths, experimenting with different technologies and learning something new with every project."
+            "I'm a second-year Computer Science student at BML Munjal University, figuring things out one line of code at a time. I've explored Python, Java and C++, experimented with web development, and built projects along the way. Outside the technical side, I enjoy social media, marketing and being involved in college events. I like exploring different things, taking up new challenges and learning as I go."
           }
         </p>
       </div>
@@ -51,7 +48,7 @@ export function AboutIntro() {
             </span>
             <div className="flex flex-col">
               <span className="font-semibold">System properties</span>
-              <span className="font-mono text-xs text-muted-foreground">{'user: yashika.c'}</span>
+              <span className="font-mono text-xs text-muted-foreground">{'user: yashika'}</span>
             </div>
           </div>
           <dl className="flex flex-col divide-y-2 divide-dashed divide-ink/20 rounded-sm border-2 border-ink">
@@ -63,7 +60,6 @@ export function AboutIntro() {
             ))}
           </dl>
         </RetroWindow>
-        <p className="absolute -bottom-9 right-2 rotate-2 font-hand text-xl text-ink">{'currently loading: year 2...'}</p>
       </div>
     </div>
   )

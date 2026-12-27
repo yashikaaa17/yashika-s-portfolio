@@ -36,7 +36,7 @@ export function BeyondCode() {
             className="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 rotate-2 border border-ink/20 bg-card/80"
           />
           <Megaphone className="size-6 text-primary" aria-hidden="true" />
-          <h3 className="mt-3 text-2xl font-bold tracking-tight">SCI-MATX</h3>
+          <h3 className="mt-3 text-2xl font-bold tracking-tight">SCI-MAT</h3>
           <p className="font-hand text-xl text-primary">Social Media & Marketing Executive Committee</p>
           <p className="mt-3 text-pretty text-sm leading-relaxed text-muted-foreground">
             Interest and involvement in social media, marketing, content and communication.
@@ -73,7 +73,7 @@ export function BeyondCode() {
             annual fest
           </span>
           <h3 className="text-2xl font-bold tracking-tight">67th Milestone</h3>
-          <p className="font-hand text-xl text-primary">Marketing & Outreach Executive Committee</p>
+          <p className="font-hand text-xl text-primary">Marketing & Outreach OC</p>
           <p className="text-pretty text-sm leading-relaxed text-muted-foreground">
             {"Part of the organising team for my university's annual college festival."}
           </p>

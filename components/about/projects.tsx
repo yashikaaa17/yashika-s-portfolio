@@ -31,9 +31,9 @@ const PROJECTS = [
 
 export function Projects() {
   return (
-    <section aria-labelledby="projects-title" id="projects" className="flex scroll-mt-8 flex-col gap-10">
+    <section aria-labelledby="about-projects-title" className="flex flex-col gap-10">
       <SectionHeading
-        id="projects-title"
+        id="about-projects-title"
         label="~/projects"
         title="From ideas to actual projects"
         note="things I've actually built (and debugged)"
