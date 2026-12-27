@@ -2,7 +2,9 @@ import { SectionHeading } from '@/components/about/section-heading'
 import { PixelArt } from '@/components/pixel-art'
 import { type Project, ProjectWindow } from '@/components/projects/project-window'
 
-// Add real URLs to `github` / `demo` (or an `image`) when they exist; empty ones render as "(soon)".
+// GitHub / Live Demo buttons appear only once a real URL is set in `links`.
+// Add `image: { src: '/images/<file>.png', alt: '...' }` to replace a screenshot placeholder.
+// An empty `tech` or `features` array shows a "to be added" placeholder.
 const PROJECTS: Project[] = [
   {
     id: 'ai_wardrobe',
@@ -14,36 +16,24 @@ const PROJECTS: Project[] = [
       'A wardrobe and styling web application that combines technology with fashion and outfit discovery.',
     tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
     note: 'fashion, but make it code',
-    links: { showGithub: true, showDemo: true },
+    links: { github: '', demo: '' },
     tone: 'primary',
-    className: 'lg:col-span-7 lg:-rotate-1',
+    className: 'lg:-rotate-1',
   },
   {
-    id: 'backend_dev',
-    windowTitle: 'backend_dev.sh',
-    path: 'C:\\projects\\backend_dev\\',
-    title: 'Backend Development',
-    category: 'Backend Development',
-    description:
-      'Backend development work involving user authentication, database schemas, API development and CRUD operations.',
-    tech: ['Node.js', 'Express.js', 'MongoDB Atlas'],
-    note: 'where the real magic hides',
-    links: { showGithub: true },
+    id: 'presentation_controller',
+    windowTitle: 'presentation_controller.exe',
+    path: 'C:\\projects\\presentation_controller\\',
+    title: 'Presentation Controller',
+    category: 'Software Development',
+    status: 'solo build',
+    description: 'A project I independently built to control presentations.',
+    tech: [],
+    features: [],
+    note: 'next slide, please',
+    links: { github: '', demo: '' },
     tone: 'ink',
-    className: 'lg:col-span-5 lg:mt-16 lg:rotate-1',
-  },
-  {
-    id: 'quantum_llm',
-    windowTitle: 'quantum_llm.research',
-    path: 'C:\\projects\\research\\quantum_llm\\',
-    title: 'Quantum + LLM Project',
-    category: 'Academic / AI Research',
-    description:
-      'Symmetry-Protected Quantum Neural Network Adapters for Parameter-Efficient LLM Fine-Tuning.',
-    note: 'big words, bigger curiosity',
-    tone: 'sky',
-    layout: 'wide',
-    className: 'lg:col-span-10 lg:col-start-2 lg:-rotate-[0.5deg]',
+    className: 'lg:mt-12 lg:rotate-1',
   },
 ]
 
@@ -69,7 +59,7 @@ export function ProjectsSection() {
           </div>
         </div>
 
-        <div className="grid gap-16 lg:grid-cols-12 lg:gap-x-8 lg:gap-y-20">
+        <div className="grid gap-16 lg:grid-cols-2 lg:gap-10">
           {PROJECTS.map((project) => (
             <ProjectWindow key={project.id} project={project} />
           ))}

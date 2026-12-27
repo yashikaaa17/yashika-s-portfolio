@@ -2,7 +2,6 @@ import { AboutIntro } from '@/components/about/about-intro'
 import { Achievement } from '@/components/about/achievement'
 import { BeyondCode } from '@/components/about/beyond-code'
 import { ClosingNote } from '@/components/about/closing-note'
-import { Projects } from '@/components/about/projects'
 import { TechStack } from '@/components/about/tech-stack'
 
 export function AboutSection() {
@@ -11,7 +10,6 @@ export function AboutSection() {
       <div className="mx-auto flex max-w-6xl flex-col gap-24 px-5 py-20 md:gap-32 md:px-8 md:py-28">
         <AboutIntro />
         <TechStack />
-        <Projects />
         <Achievement />
         <BeyondCode />
         <ClosingNote />

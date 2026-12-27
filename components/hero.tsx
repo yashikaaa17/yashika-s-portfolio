@@ -1,4 +1,4 @@
-import { ArrowRight, Mail } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { PhotoWindow } from '@/components/photo-window'
 import { PixelArt } from '@/components/pixel-art'
 import { Squiggle } from '@/components/doodles'
@@ -60,14 +60,6 @@ export function Hero() {
               Explore my projects
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
             </a>
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 rounded-md border-2 border-ink bg-card px-6 py-3 font-semibold text-foreground transition-all hover:bg-secondary active:translate-y-0.5"
-            >
-              <Mail className="size-4" aria-hidden="true" />
-              Say hello
-            </a>
-            <span className="hidden -rotate-3 font-hand text-xl text-primary sm:inline">{'<- pick one :)'}</span>
           </div>
         </div>
 
