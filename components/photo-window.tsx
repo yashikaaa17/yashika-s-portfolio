@@ -18,21 +18,23 @@ export function PhotoWindow() {
 
         <figure className="overflow-hidden rounded-md border-2 border-ink bg-card shadow-hard-lg">
           <div className="flex items-center justify-between border-b-2 border-ink bg-primary px-3 py-1.5 text-primary-foreground">
-            <span className="font-mono text-xs tracking-wide">yashika_irl.png</span>
+            <span className="font-mono text-xs tracking-wide">yashika_irl.jpg</span>
             <span className="flex gap-1" aria-hidden="true">
               <span className="size-3 border-2 border-primary-foreground" />
               <span className="size-3 border-2 border-primary-foreground bg-primary-foreground" />
             </span>
           </div>
-          <div className="relative aspect-[4/5] bg-secondary p-2">
-            <Image
-              src="/images/yashika.png"
-              alt="Portrait of Yashika Choudhary smiling at her desk"
-              fill
-              priority
-              sizes="(max-width: 640px) 80vw, 420px"
-              className="object-cover p-2"
-            />
+          <div className="relative aspect-[4/5] bg-secondary">
+            <div className="absolute inset-2 overflow-hidden">
+              <Image
+                src="/images/yashika.jpg"
+                alt="Yashika Choudhary in a black suit, leaning against a wall of orange panels"
+                fill
+                priority
+                sizes="(max-width: 640px) 80vw, 420px"
+                className="origin-[51%_58%] scale-[1.75] object-cover"
+              />
+            </div>
           </div>
           <figcaption className="flex items-center justify-between border-t-2 border-ink px-3 py-2 font-mono text-xs text-muted-foreground">
             <span>1 of 1 · 100%</span>
