@@ -54,7 +54,7 @@ export function Hero() {
 
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <a
-              href="#projects"
+              href="/projects"
               className="group inline-flex items-center gap-2 rounded-md border-2 border-ink bg-primary px-6 py-3 font-semibold text-primary-foreground shadow-hard transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--ink)] active:translate-x-1 active:translate-y-1 active:shadow-none"
             >
               Explore my projects
