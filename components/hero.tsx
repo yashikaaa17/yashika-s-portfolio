@@ -66,13 +66,7 @@ export function Hero() {
         <PhotoWindow />
       </div>
 
-      <div className="border-y-2 border-ink bg-ink py-2 text-primary-foreground">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-1 px-5 font-mono text-xs md:px-8">
-          <span>{'> status: learning something new'}</span>
-          <span className="hidden sm:inline">{'> mood: curious'}</span>
-          <span>{'> scroll for more ↓'}</span>
-        </div>
-      </div>
+     
     </section>
   )
 }

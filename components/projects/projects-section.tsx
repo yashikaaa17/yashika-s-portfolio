@@ -6,20 +6,36 @@ import { type Project, ProjectWindow } from '@/components/projects/project-windo
 // Add `image: { src: '/images/<file>.png', alt: '...' }` to replace a screenshot placeholder.
 // An empty `tech` or `features` array shows a "to be added" placeholder.
 const PROJECTS: Project[] = [
+
   {
     id: 'ai_wardrobe',
     windowTitle: 'ai_wardrobe.exe',
     path: 'C:\\projects\\ai_wardrobe\\',
     title: 'AI Wardrobe',
     category: 'Web Development',
+    status: 'Group Project',
     description:
-      'A wardrobe and styling web application that combines technology with fashion and outfit discovery.',
+      'A wardrobe and styling web application that combines technology with fashion, helping users explore outfits and manage their personal wardrobes.',
+    image: {
+      src: '/images/ai_wardrobe.png',
+      alt: 'AI Wardrobe project screenshot',
+    },
     tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
-    note: 'fashion, but make it code',
-    links: { github: '', demo: '' },
+    features: [
+      'Contributed to frontend development across multiple pages.',
+      'Played a major role in developing the Explore My Style page.',
+      'Worked on UI/UX design and interactive elements using JavaScript.',
+      'Helped create a consistent and user-friendly interface.',
+    ],
+
+    links: {
+      github: 'https://github.com/yashikaaa17/AI-WARDROBE',
+      demo: '',
+    },
     tone: 'primary',
     className: 'lg:-rotate-1',
   },
+
   {
     id: 'presentation_controller',
     windowTitle: 'presentation_controller.exe',
@@ -28,10 +44,17 @@ const PROJECTS: Project[] = [
     category: 'Software Development',
     status: 'solo build',
     description: 'A project I independently built to control presentations.',
-    tech: [],
-    features: [],
-    note: 'next slide, please',
-    links: { github: '', demo: '' },
+    image: {
+      src: '/images/presentation_controller2.png',
+      alt: 'Presentation controller project screenshot',
+    },
+
+    tech: ['Python', 'OpenCV', 'MediaPipe', 'AppleScript'],
+    features: ['Real-time hand gesture recognition.',
+      'Gesture-based slide navigation.',
+      'Digital laser pointer using hand tracking.',
+      'Zoom control through hand gestures.',],
+    links: { github: 'https://github.com/yashikaaa17/macOS-gesture-presentation-controller', demo: '' },
     tone: 'ink',
     className: 'lg:mt-12 lg:rotate-1',
   },

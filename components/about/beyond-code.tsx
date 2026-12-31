@@ -52,12 +52,12 @@ export function BeyondCode() {
             <h3 className="text-2xl font-bold tracking-tight">Techstorm 3.0</h3>
             <p className="font-hand text-xl text-primary">Judges & PR Team</p>
             <p className="text-pretty text-sm leading-relaxed text-muted-foreground">
-              {"Involved in the college technical fest's Judges and Public Relations team."}
+              {"Involved in the hackathon's Judges and Public Relations team."}
             </p>
           </div>
           <div className="flex w-14 flex-col items-center justify-between border-l-2 border-dashed border-ink bg-primary py-5 text-primary-foreground">
             <Mic className="size-5" aria-hidden="true" />
-            <span className="font-mono text-xs [writing-mode:vertical-rl]">{'tech fest'}</span>
+            <span className="font-mono text-xs [writing-mode:vertical-rl]">{'Hackathon'}</span>
             <Ticket className="size-5" aria-hidden="true" />
           </div>
         </article>

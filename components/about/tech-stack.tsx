@@ -1,3 +1,4 @@
+
 import { RetroWindow } from '@/components/about/retro-window'
 import { SectionHeading } from '@/components/about/section-heading'
 import { cn } from '@/lib/utils'
@@ -13,7 +14,7 @@ const STACK = [
     ],
   },
   {
-    folder: 'web_dev/',
+    folder: 'frontend/',
     tone: 'sky' as const,
     items: [
       { name: 'HTML', tag: '</>' },
@@ -22,61 +23,87 @@ const STACK = [
     ],
   },
   {
-    folder: 'backend_and_db/',
+    folder: 'backend/',
     tone: 'ink' as const,
     items: [
       { name: 'Node.js', tag: 'nd' },
       { name: 'Express.js', tag: 'ex' },
+    ],
+  },
+  {
+    folder: 'database/',
+    tone: 'primary' as const,
+    items: [
       { name: 'MongoDB', tag: 'db' },
     ],
   },
   {
     folder: 'python_libraries/',
-    tone: 'primary' as const,
+    tone: 'sky' as const,
     items: [
       { name: 'NumPy', tag: 'np' },
       { name: 'Pandas', tag: 'pd' },
       { name: 'Matplotlib', tag: 'plt' },
     ],
   },
+  {
+    folder: 'developer_tools/',
+    tone: 'ink' as const,
+    items: [
+      { name: 'Git', tag: 'git' },
+      { name: 'GitHub', tag: 'gh' },
+      { name: 'VS Code', tag: 'vsc' },
+    ],
+  },
 ]
-
-const TILTS = ['lg:-rotate-1', 'lg:rotate-1', 'lg:rotate-1', 'lg:-rotate-1']
 
 export function TechStack() {
   return (
-    <section aria-labelledby="skills-title" id="skills" className="flex scroll-mt-8 flex-col gap-10">
-      <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-        <SectionHeading id="skills-title" label="~/tech_stack" title="Languages I've been playing around with" />
-        <p className="max-w-sm text-pretty text-sm leading-relaxed text-muted-foreground">
-          {
-            "I've learned these and I'm still exploring, practising and strengthening my understanding of each one. "
-          }
-          <span className="font-hand text-xl text-primary">{'(not an expert, just very curious!)'}</span>
+    <section
+      aria-labelledby="skills-title"
+      id="skills"
+      className="flex flex-col gap-6"
+    >
+      <div className="flex flex-col gap-2">
+        <SectionHeading
+          id="skills-title"
+          label="~/tech_stack"
+          title="My developer toolkit"
+        />
+
+        <p className="max-w-xl text-sm leading-relaxed text-muted-foreground">
+          Languages, frameworks, libraries and tools I've been learning
+          and building with.
+          <span className="font-hand text-lg text-primary">
+            {' (always learning something new!)'}
+          </span>
         </p>
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-2">
-        {STACK.map((group, i) => (
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {STACK.map((group) => (
           <RetroWindow
             key={group.folder}
             title={group.folder}
             tone={group.tone}
-            className={cn('transition-transform duration-300 hover:-translate-y-1 hover:rotate-0', TILTS[i])}
+            className="h-full"
           >
-            <ul className="grid grid-cols-3 gap-3">
+            <ul className="grid grid-cols-3 gap-2">
               {group.items.map((item) => (
                 <li
                   key={item.name}
-                  className="group flex flex-col items-center gap-2 rounded-sm p-2 text-center transition-colors hover:bg-secondary"
+                  className="group flex flex-col items-center gap-1.5 rounded-sm p-1.5 text-center transition-colors hover:bg-secondary"
                 >
                   <span
                     aria-hidden="true"
-                    className="flex size-12 items-center justify-center rounded-sm border-2 border-ink bg-card font-mono text-sm font-bold text-primary shadow-hard-sm transition-transform group-hover:-rotate-6"
+                    className="flex size-10 items-center justify-center rounded-sm border-2 border-ink bg-card font-mono text-xs font-bold text-primary shadow-hard-sm transition-transform group-hover:-rotate-6"
                   >
                     {item.tag}
                   </span>
-                  <span className="text-sm font-medium">{item.name}</span>
+
+                  <span className="text-xs font-medium">
+                    {item.name}
+                  </span>
                 </li>
               ))}
             </ul>

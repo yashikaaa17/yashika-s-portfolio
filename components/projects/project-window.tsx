@@ -14,7 +14,7 @@ export type Project = {
   status?: string
   tech?: string[]
   features?: string[]
-  note: string
+ 
   links?: { github?: string; demo?: string }
   image?: { src: string; alt: string }
   tone: 'primary' | 'ink' | 'sky'
@@ -41,7 +41,7 @@ export function ProjectWindow({ project }: { project: Project }) {
         project.className,
       )}
     >
-      <p className="absolute -top-8 right-4 rotate-2 font-hand text-xl text-primary">{project.note}</p>
+      
       <RetroWindow
         title={project.windowTitle}
         tone={project.tone}
