@@ -45,7 +45,7 @@ const PROJECTS: Project[] = [
     status: 'solo build',
     description: 'A project I independently built to control presentations.',
     image: {
-      src: '/images/presentation_controller2.png',
+      src: '/images/Presentation_controller2.png',
       alt: 'Presentation controller project screenshot',
     },
 
