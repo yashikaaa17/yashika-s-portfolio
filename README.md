@@ -26,7 +26,7 @@ Welcome to my personal portfolio! A little space to showcase my projects, skills
 ## 📬 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/yashika-choudharybmu/): [Yashika Choudhary](https://www.linkedin.com/in/yashika-choudharybmu/)
-- [Email]yashika.choudhary.25cse@bmu.edu.in)\:yashika[.choudhary.25cse@bmu.edu.in](yashika.choudhary.25cse@bmu.edu.in)
+- [Email]yashika.choudhary.25cse@bmu.edu.in
 
 ---
 
